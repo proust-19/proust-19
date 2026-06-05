@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there! I'm Purshotam Kumar 👋
 
-<!--
-**proust-19/proust-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring AI & Machine Learning Engineer and student at IIT Guwahati, passionate about Deep Learning, Data Science, and Quantitative Finance. I love building high-speed products, tuning models, and optimizing trading alphas.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies & Tools
+
+- **Languages:** Python, C++, SQL, Bash
+- **Frameworks & Libraries:** PyTorch, Scikit-Learn, XGBoost, FastAPI, Pandas, NumPy
+- **Tools & Environments:** Git & GitHub, Linux (WSL), VS Code, Google Colab GPU Setups, Jupyter Notebooks
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=proust-19&show_icons=true&theme=dark&hide_border=true" alt="Purshotam's GitHub Stats" height="180px" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=proust-19&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="Most Used Languages" height="180px" />
+</p>
+
+---
+
+### 🤝 Connect with Me
+
+<p align="left">
+  <a href="https://github.com/proust-19">
+    <img src="https://img.shields.io/badge/GitHub-proust--19-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-Purshotam%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p> 
